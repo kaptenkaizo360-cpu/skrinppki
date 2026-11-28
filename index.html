@@ -487,6 +487,17 @@ table{border-radius:6px}
 @media(max-width:1100px){.pie-bd{grid-template-columns:1fr}.pie .lg{margin-top:4px}}
 @media(max-width:760px){.pie.many .lg{grid-template-columns:1fr}.pie.many .lg button:nth-last-child(2){border-bottom:1px solid #eef1f5!important}.ana .wide .pie-bd{grid-template-columns:1fr}}
 </style>
+<style id="regCss">
+.ptitle{display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+.reg-btn{margin-left:auto;font-size:13px!important;padding:6px 14px!important}
+.newb{display:inline-block;margin-left:8px;background:#0f766e;color:#fff;font:800 10px Inter,sans-serif;letter-spacing:.06em;padding:2px 7px;border-radius:999px;vertical-align:middle}
+.reg-modal{max-width:520px;border-color:#0f766e!important}.reg-modal .mh{background:#0f766e!important;color:#fff}
+.reg-modal{max-height:calc(100vh - 32px);overflow:auto}
+.rg-info{font-size:12.5px;font-weight:600;color:#64748b;background:#f8fafc;border:1px dashed #cbd5e1;border-radius:10px;padding:8px 10px}
+.rg-info.ok{color:#065f46;background:#ecfdf5;border:1px solid #a7f3d0}
+tr.flash td{background:#fef9c3!important;transition:background .4s}
+@media print{.reg-btn,.newb{display:none!important}}
+</style>
 </head><body>
 <aside id="sb" class="sb"><div class="sb-in">
  <div class="sb-hd"><div class="sb-logo">🏫</div><div><b>Pendidikan Khas</b><small>SK Seri Intan · JBA2044</small></div><button class="sb-x" onclick="SB.toggle(false)" aria-label="Tutup">✕</button></div>
@@ -742,20 +753,30 @@ t();setInterval(t,30000)})();
 <div class="lv" id="lv"><div class="lv-wrap"><div class="lv-top"><div><h2 id="lvT">Senarai Murid</h2><div class="sub">Pendidikan Khas SK Seri Intan · Murid Pemegang Kad OKU 2026</div></div>
 <div class="pbd-row"><button class="btn b-blue" onclick="closeList()">🏠 Dashboard</button><div class="seg" id="lvTabs"></div></div></div>
 <div class="tools"><span id="fPill"></span><input id="q" placeholder="🔍 Cari nama / No. KP / kelas..."><button class="btn b-mint" onclick="openPdfList()">📄 Senarai PDF</button><button class="btn b-blue" onclick="window.print()">🖨 Cetak</button></div>
-<div class="panel main"><div class="ptitle">📋 Senarai Murid PPKI (7–12 Tahun) <span class="pc" id="cPPKI"></span></div><div class="tbl"><table>
+<div class="panel main"><div class="ptitle">📋 Senarai Murid PPKI (7–12 Tahun) <span class="pc" id="cPPKI"></span><button class="btn b-mint reg-btn" onclick="openReg('pp')">➕ Daftar Murid Baharu</button></div><div class="tbl"><table>
 <thead><tr><th class=c>Bil.</th><th>Nama Murid</th><th>No. KP</th><th class=c>Tarikh Lahir</th><th class=c>Umur*</th><th class=c>Kelas</th><th class="c act">Tindakan</th></tr></thead>
 <tbody id="tb"></tbody></table></div>
 <div class="note">* Umur sebenar setakat tarikh hari ini. Murid PPKI dikumpulkan ikut kelas (UUM, USM, UKM, UTM, UPM), nama disusun mengikut abjad.</div></div>
-<div class="panel pra-panel"><div class="ptitle">🧸 Senarai Murid Prasekolah PPKI (6 Tahun) <span class="tag">PRAPPKI</span> <span class="pc" id="cPRA"></span></div><div class="tbl"><table>
+<div class="panel pra-panel"><div class="ptitle">🧸 Senarai Murid Prasekolah PPKI (6 Tahun) <span class="tag">PRAPPKI</span> <span class="pc" id="cPRA"></span><button class="btn b-mint reg-btn" onclick="openReg('pra')">➕ Daftar Murid Baharu</button></div><div class="tbl"><table>
 <thead><tr><th class=c>Bil.</th><th>Nama Murid</th><th>No. KP</th><th class=c>Tarikh Lahir</th><th class=c>Umur*</th><th class=c>Kelas</th><th class="c act">Tindakan</th></tr></thead>
 <tbody id="tbp"></tbody></table></div></div>
-<div class="panel ap-panel"><div class="ptitle">🎒 Senarai Murid Aliran Perdana (D1–D6) <span class="pc" id="cAP"></span></div><div class="tbl"><table>
+<div class="panel ap-panel"><div class="ptitle">🎒 Senarai Murid Aliran Perdana (D1–D6) <span class="pc" id="cAP"></span><button class="btn b-mint reg-btn" onclick="openReg('ap')">➕ Daftar Murid Baharu</button></div><div class="tbl"><table>
 <thead><tr><th class=c>Bil.</th><th>Nama Murid</th><th>No. KP</th><th class=c>Tarikh Lahir</th><th class=c>Umur*</th><th class=c>Kelas</th><th class="c act">Tindakan</th></tr></thead>
 <tbody id="tba"></tbody></table></div></div>
 <div class="panel dl-panel"><div class="ptitle">🗑 Rekod Dipadam &amp; Sebab</div><div class="tbl"><table>
 <thead><tr><th class=c>Bil.</th><th>Nama Murid</th><th>No. KP</th><th class=c>Kelas</th><th>Sebab</th><th>Catatan</th><th>Dipadam Oleh</th><th class=c>Tarikh</th><th class="c act">Tindakan</th></tr></thead>
 <tbody id="tbd"></tbody></table></div></div>
 </div></div>
+<div class="ov" id="ovB" style="z-index:60"><div class="modal reg-modal"><div class="mh">➕ Pendaftaran Murid Baharu</div><div class="mb">
+<label>Bahagian <span class="req">*</span><select id="rgGrp" onchange="regKelas()"><option value="pp">📋 Murid PPKI (7–12 Tahun)</option><option value="pra">🧸 Prasekolah PPKI (6 Tahun)</option><option value="ap">🎒 Aliran Perdana (D1–D6)</option></select></label>
+<label>Kelas <span class="req">*</span><select id="rgKls"></select></label>
+<label>Nama penuh murid <span class="req">*</span><input id="rgNama" placeholder="Seperti dalam MyKid / sijil lahir" autocomplete="off"></label>
+<label>No. Kad Pengenalan (MyKid) <span class="req">*</span><input id="rgIC" inputmode="numeric" maxlength="14" placeholder="Contoh: 180512010123" oninput="regIC()" autocomplete="off"></label>
+<div class="rg-info" id="rgInfo">Tarikh lahir dan jantina diisi automatik daripada No. KP.</div>
+<label>No. Rujukan EMBPK <small style="font-weight:600;color:#64748b">(jika ada)</small><input id="rgRef" placeholder="EMBPK-2026-JBA2044-…" autocomplete="off"></label>
+<label>Didaftarkan oleh <span class="req">*</span><input id="rgGuru" placeholder="Nama guru"></label>
+<div class="err" id="rgErr"></div></div>
+<div class="mf"><button class="btn b-peach" onclick="closeReg()">Batal</button><button class="btn b-mint" onclick="saveReg()">💾 Daftar &amp; Simpan</button></div></div></div>
 <div class="ov" id="ov"><div class="modal"><div class="mh">🗑 Padam Rekod Murid</div><div class="mb">
 <div class="who" id="mWho"></div>
 <label>Sebab dipadam <span class="req">*</span><select id="fSebab"><option value="">Pilih sebab</option>
@@ -779,6 +800,9 @@ let deleted={};try{deleted=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){
 function save(){try{localStorage.setItem(KEY,JSON.stringify(deleted))}catch(e){}}
 const KELAS=['UUM','USM','UKM','UTM','UPM','PRAPPKI','D1','D2','D3','D4','D5','D6'];
 let kls={};try{kls=JSON.parse(localStorage.getItem(KEY+'_kelas')||'{}')}catch(e){}
+let baru={};try{baru=JSON.parse(localStorage.getItem(KEY+'_baru')||'{}')}catch(e){}
+function mergeBaru(){for(let i=DATA.length-1;i>=0;i--)if(DATA[i]._baru&&!baru[DATA[i].ic])DATA.splice(i,1);Object.values(baru).forEach(b=>{if(!b||!b.ic)return;const e=DATA.find(d=>d.ic===b.ic);if(e)Object.assign(e,b);else DATA.push(Object.assign({_baru:1},b))})}
+mergeBaru();
 const BASE=d=>(2026-+d.dob.slice(0,4))===6?'PRAPPKI':d.kelas;
 const K=d=>kls[d.ic]||BASE(d);
 const kOrd=k=>{const i=KELAS.indexOf(k);return i<0?99:i};
@@ -833,7 +857,7 @@ function render(){
  const isPRA=d=>K(d)==='PRAPPKI';
  const pp=act.filter(d=>!isAP(d)&&!isPRA(d)),ap=act.filter(isAP),pra=act.filter(isPRA);
  const match=d=>passF(d)&&(!q||(d.nama+' '+d.ic+' '+K(d)).toLowerCase().includes(q));
- const row=(d,n)=>{const [y,m]=age(d.dob);return `<tr><td class=c>${n}</td><td><b>${esc(d.nama)}</b></td><td class=m>${d.ic}</td><td class=c>${fmtD(d.dob)}</td><td class=c><span class="age">${y} thn ${m} bln</span></td><td class=c>${kSel(d)}</td><td class="c act"><button class="btn b-del" onclick="openM('${d.ic}')">Padam</button></td></tr>`};
+ const row=(d,n)=>{const [y,m]=age(d.dob);return `<tr><td class=c>${n}</td><td><b>${esc(d.nama)}</b>${d._baru?'<span class="newb" title="Didaftar '+esc(d.oleh||'')+'">BARU</span>':''}</td><td class=m>${d.ic}</td><td class=c>${fmtD(d.dob)}</td><td class=c><span class="age">${y} thn ${m} bln</span></td><td class=c>${kSel(d)}</td><td class="c act"><button class="btn b-del" onclick="openM('${d.ic}')">Padam</button></td></tr>`};
  document.getElementById('cPPKI').textContent=pp.length;document.getElementById('cPRA').textContent=pra.length;
  const hp=pra.map((d,j)=>match(d)?row(d,j+1):'').join('');
  document.getElementById('tbp').innerHTML=hp||`<tr><td colspan="7" class="empty">${pra.length?'Tiada padanan.':'Tiada murid prasekolah PPKI.'}</td></tr>`;document.getElementById('cAP').textContent=ap.length;
@@ -857,6 +881,34 @@ function render(){
  document.getElementById('mDel').textContent=dl.length;
  document.getElementById('tbd').innerHTML=dl.length?dl.map((d,j)=>{const x=deleted[d.ic];return`<tr><td class=c>${j+1}</td><td><b>${esc(d.nama)}</b></td><td class=m>${d.ic}</td><td class=c><span class="kls">${esc(K(d))}</span></td><td><span class="reason">${esc(x.sebab)}</span></td><td>${esc(x.catatan)}</td><td>${esc(x.guru)}</td><td class=c>${new Date(x.t).toLocaleString('ms-MY',{dateStyle:'short',timeStyle:'short'})}</td><td class="c act"><button class="btn b-res" onclick="restore('${d.ic}')">↩ Pulih</button></td></tr>`}).join(''):'<tr><td colspan="9" class="empty">Belum ada rekod dipadam ✨</td></tr>';
 }
+
+const REGK={pp:[['UUM','UUM'],['USM','USM'],['UKM','UKM'],['UTM','UTM'],['UPM','UPM'],['PPKI','Belum ditetapkan']],pra:[['PRAPPKI','PRAPPKI']],ap:['D1','D2','D3','D4','D5','D6'].map(k=>[k,k])};
+function regKelas(pre){const g=document.getElementById('rgGrp').value,s=document.getElementById('rgKls');s.innerHTML=REGK[g].map(([v,l])=>`<option value="${v}">${l}</option>`).join('');if(pre)s.value=pre}
+function icDob(ic){if(!/^\d{12}$/.test(ic))return null;const yy=+ic.slice(0,2),mm=+ic.slice(2,4),dd=+ic.slice(4,6),y=(yy<=26?2000:1900)+yy;const dt=new Date(y,mm-1,dd);if(dt.getFullYear()!==y||dt.getMonth()!==mm-1||dt.getDate()!==dd)return null;return `${y}-${String(mm).padStart(2,'0')}-${String(dd).padStart(2,'0')}`}
+function regIC(){const e=document.getElementById('rgIC');const ic=e.value.replace(/\D/g,'');const inf=document.getElementById('rgInfo');const dob=icDob(ic);
+ if(!dob){inf.className='rg-info';inf.textContent=ic.length<12?'Tarikh lahir dan jantina diisi automatik daripada No. KP.':'⚠ No. KP tidak sah (semak 6 digit pertama: YYMMDD).';return}
+ const u=2026-+dob.slice(0,4),g=document.getElementById('rgGrp');
+ inf.className='rg-info ok';inf.innerHTML=`🎂 <b>${fmtD(dob)}</b> · Umur persekolahan 2026: <b>${u} tahun</b> · Jantina: <b>${(+ic.slice(-1))%2?'Lelaki':'Perempuan'}</b>`;
+ if(!regIC.touched){if(u===6&&g.value!=='pra'){g.value='pra';regKelas()}}}
+function openReg(g){document.getElementById('rgGrp').value=g||'pp';regKelas();regIC.touched=false;
+ ['rgNama','rgIC','rgRef'].forEach(id=>document.getElementById(id).value='');document.getElementById('rgErr').textContent='';regIC();
+ try{document.getElementById('rgGuru').value=localStorage.getItem(KEY+'_guru')||''}catch(e){}
+ document.getElementById('ovB').classList.add('on');setTimeout(()=>document.getElementById('rgNama').focus(),50)}
+function closeReg(){document.getElementById('ovB').classList.remove('on')}
+function saveReg(){const E=document.getElementById('rgErr'),g=document.getElementById('rgGrp').value,k=document.getElementById('rgKls').value;
+ const nama=document.getElementById('rgNama').value.trim().replace(/\s+/g,' ').toUpperCase(),ic=document.getElementById('rgIC').value.replace(/\D/g,''),ref=document.getElementById('rgRef').value.trim(),guru=document.getElementById('rgGuru').value.trim();
+ if(!nama||nama.length<3){E.textContent='⚠ Sila isi nama penuh murid.';return}
+ const dob=icDob(ic);if(!dob){E.textContent='⚠ No. KP mesti 12 digit dan sah (YYMMDD di depan).';return}
+ if(!guru){E.textContent='⚠ Sila isi nama guru yang mendaftar.';return}
+ const ada=DATA.find(d=>d.ic===ic);if(ada&&!deleted[ic]){E.textContent=`⚠ No. KP ini sudah wujud: ${ada.nama} (${K(ada)}).`;return}
+ const rec={ref:ref||('BARU-2026-'+ic.slice(-6)),nama,ic,kelas:k,dob,oleh:guru,t:new Date().toISOString()};
+ baru[ic]=rec;try{localStorage.setItem(KEY+'_baru',JSON.stringify(baru));localStorage.setItem(KEY+'_guru',guru)}catch(e){}
+ if(deleted[ic]){delete deleted[ic];save()}
+ mergeBaru();const d=DATA.find(x=>x.ic===ic);
+ if(BASE(d)!==k){kls[ic]=k}else delete kls[ic];try{localStorage.setItem(KEY+'_kelas',JSON.stringify(kls))}catch(e){}
+ closeReg();render();toast(`✅ ${nama} didaftarkan ke ${{pp:'Murid PPKI',pra:'Prasekolah PPKI',ap:'Aliran Perdana'}[g]} · ${k==='PPKI'?'belum ditetapkan kelas':'Kelas '+k}`);
+ const sec={pp:'pp',pra:'pra',ap:'ap'}[g];if(document.getElementById('lv').classList.contains('on'))openList(sec);
+ setTimeout(()=>{const tr=[...document.querySelectorAll('td.m')].find(t=>t.textContent===ic);if(tr){const r=tr.parentElement;r.scrollIntoView({block:'center',behavior:'smooth'});r.classList.add('flash');setTimeout(()=>r.classList.remove('flash'),2600)}},120)}
 function openM(ic){pending=DATA.find(d=>d.ic===ic);
  document.getElementById('mWho').innerHTML=`${esc(pending.nama)}<small>${pending.ic} · ${esc(K(pending))}</small>`;
  ['fSebab','fCatatan'].forEach(id=>document.getElementById(id).value='');
@@ -3013,7 +3065,7 @@ const DEF={url:'https://script.google.com/macros/s/AKfycbzHP6kVG-SYnA7u_2iRpKRQz
 const LS=window.localStorage,_set=Storage.prototype.setItem,_get=Storage.prototype.getItem;
 const raw=(k,v)=>{try{_set.call(LS,k,v)}catch(e){}},rd=k=>{try{return _get.call(LS,k)}catch(e){return null}};
 const ST=[
- {id:'del',ls:KEY,mod:'main'},{id:'kls',ls:KEY+'_kelas',mod:'main'},{id:'guru',ls:KEY+'_guru',mod:'guru',str:true},
+ {id:'del',ls:KEY,mod:'main'},{id:'kls',ls:KEY+'_kelas',mod:'main'},{id:'baru',ls:KEY+'_baru',mod:'main'},{id:'guru',ls:KEY+'_guru',mod:'guru',str:true},
  {id:'rpi',ls:KEY+'_rpi',mod:'rpi'},{id:'pbd',ls:KEY+'_pbd',mod:'pbd',exclude:['per']},{id:'jw',ls:'jw-ppki',mod:'jw',include:['gk']}];
 const byLs={};ST.forEach(s=>byLs[s.ls]=s);
 const J=x=>JSON.stringify(x);
@@ -3057,7 +3109,7 @@ async function push(){const d=diff();if(!d.length)return 0;
   part.forEach(x=>{const m=shadow[x.s.id]=shadow[x.s.id]||{};if(x.del)delete m[x.p];else m[x.p]=x.val})}
  saveMeta();return d.length}
 function editingIn(id){const o=document.getElementById(id);const a=document.activeElement;return o&&o.classList.contains('on')&&a&&o.contains(a)&&/INPUT|TEXTAREA|SELECT/.test(a.tagName)||(a&&a.isContentEditable&&o&&o.contains(a))}
-const MOD={main:{ov:'lv',run(){try{deleted=JSON.parse(rd(KEY)||'{}')}catch(e){}try{kls=JSON.parse(rd(KEY+'_kelas')||'{}')}catch(e){}try{render()}catch(e){}}},
+const MOD={main:{ov:'lv',run(){try{deleted=JSON.parse(rd(KEY)||'{}')}catch(e){}try{kls=JSON.parse(rd(KEY+'_kelas')||'{}')}catch(e){}try{baru=JSON.parse(rd(KEY+'_baru')||'{}');mergeBaru()}catch(e){}try{render()}catch(e){}}},
  guru:{ov:'pl',run(){const e=document.getElementById('fGuru');if(e&&document.activeElement!==e)e.value=rd(KEY+'_guru')||''}},
  rpi:{ov:'rpi',run(){try{RPI._reload()}catch(e){}}},pbd:{ov:'pbd',run(){try{PBD._reload()}catch(e){}}},jw:{ov:'jwv',run(){try{JW._reload()}catch(e){}}}};
 function reload(mods){mods.forEach(m=>{const M=MOD[m];if(!M)return;if(editingIn(M.ov)||(m==='rpi'&&editingIn('riv'))){pend.add(m);return}muted=true;try{M.run()}finally{muted=false}});
