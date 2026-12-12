@@ -498,6 +498,52 @@ table{border-radius:6px}
 tr.flash td{background:#fef9c3!important;transition:background .4s}
 @media print{.reg-btn,.newb{display:none!important}}
 </style>
+<style id="stafCss">
+.sf-tabs{display:flex;gap:8px;margin:0 0 12px}.sf-tabs button{border:2px solid #fbcfe8;background:#fff;border-radius:999px;padding:8px 16px;font:700 14px Inter,sans-serif;cursor:pointer;color:#831843}.sf-tabs button b{background:#fce7f3;border-radius:999px;padding:1px 8px;margin-left:4px}.sf-tabs button.on{background:linear-gradient(90deg,#ec4899,#f97316);color:#fff;border-color:transparent}.sf-tabs button.on b{background:rgba(255,255,255,.3)}
+.sf-stats{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-bottom:12px}
+.sfs{background:#fff;border-radius:16px;padding:12px 14px;border:1px solid #f1e4f0;border-top:5px solid var(--c);box-shadow:0 4px 14px rgba(236,72,153,.08)}.sfs span{display:block;font:700 11px Inter,sans-serif;text-transform:uppercase;letter-spacing:.06em;color:#64748b}.sfs b{font:800 28px Inter,sans-serif;color:var(--c)}.sfs small{font-weight:600;color:#64748b;margin-left:4px}
+.sf-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:12px}.sf-bar input[type=search]{flex:1;min-width:220px;border-radius:999px;padding:10px 16px;border:2px solid #e9d5ff}.sf-sw{font:600 13px Inter,sans-serif;color:#475569;display:flex;gap:6px;align-items:center;background:#fff;padding:8px 12px;border-radius:999px;border:1px solid #e2e8f0}
+.sf-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:14px}
+.sfc{background:#fff;border-radius:18px;overflow:hidden;border:1px solid #f1e4f0;box-shadow:0 6px 18px rgba(139,92,246,.08);display:flex;flex-direction:column}
+.sfc-h{display:flex;gap:12px;align-items:center;padding:14px;background:linear-gradient(120deg,color-mix(in srgb,var(--c) 16%,#fff),#fff)}
+.sfa{width:48px;height:48px;border-radius:50%;background:var(--c);color:#fff;display:grid;place-items:center;font:800 17px Inter,sans-serif;flex:none;box-shadow:0 3px 8px color-mix(in srgb,var(--c) 40%,transparent)}
+.sfn{flex:1;min-width:0}.sfn b{display:block;font:800 14.5px Inter,sans-serif;color:#1e293b;line-height:1.25}.sfj{display:inline-block;font:700 10.5px Inter,sans-serif;text-transform:uppercase;letter-spacing:.06em;color:var(--c);margin-bottom:2px}
+.sfg{background:var(--c);color:#fff;font:800 12px Inter,sans-serif;border-radius:999px;padding:4px 10px}
+.sfc-b{padding:6px 14px 10px;display:grid;gap:6px;font:600 13px Inter,sans-serif;color:#334155;flex:1}.sfc-b i{font-style:normal;margin-right:8px}.sfc-b a{color:#2563eb;text-decoration:none;font-weight:700}.sfad{color:#64748b}
+.sfc-f{padding:0 14px 14px}.sfc-f .btn{font-size:13px;padding:6px 14px}
+.sf-modal{max-width:620px;border-color:#ec4899!important;max-height:calc(100vh - 32px);overflow:auto}.sf-modal .mh{background:linear-gradient(90deg,#ec4899,#f97316)!important;color:#fff}
+.sf-form{grid-template-columns:1fr 1fr}.sf-form .w2{grid-column:1/-1}
+@media(max-width:600px){.sf-form{grid-template-columns:1fr}.sf-grid{grid-template-columns:1fr}}
+.sf-print{display:none}
+@media print{body.sf-printing>*:not(#stf){display:none!important}body.sf-printing #stf{position:static;display:block!important;background:#fff!important}body.sf-printing #stf .lv-wrap>*:not(.sf-print){display:none!important}body.sf-printing .sf-print{display:block}.sf-print h3{font:800 14px Inter,sans-serif;text-align:center}.sf-print table{width:100%;border-collapse:collapse;font-size:9.5px}.sf-print th,.sf-print td{border:1px solid #333;padding:3px 4px;text-align:left}.sf-print th{background:#eee!important}}
+#stf{background:linear-gradient(160deg,#fff1f8,#f5f3ff 50%,#ecfeff)!important}#stf .lv-top{background:linear-gradient(100deg,#ec4899,#8b5cf6)!important;color:#fff}#stf .lv-top .sub{color:#fdf2f8!important}
+#stf[data-k="ppm"] .lv-top{background:linear-gradient(100deg,#f59e0b,#f97316)!important}
+</style>
+<style id="brightCss">
+:root{--gv-n:#4f46e5;--gv-g:#f59e0b;--gv-r:#ec4899;--gv-bg:#fdf7ff}
+body{background:radial-gradient(1200px 500px at 85% -10%,#ffe4f3 0,transparent 60%),radial-gradient(900px 500px at 10% 110%,#dcfce7 0,transparent 60%),linear-gradient(180deg,#fdf7ff,#f0f9ff)!important;background-attachment:fixed!important}
+.gv-util{background:linear-gradient(90deg,#6366f1,#8b5cf6 35%,#ec4899 70%,#f97316)!important}
+.gv-head{background:rgba(255,255,255,.85)!important;backdrop-filter:blur(6px);border-bottom:0!important;box-shadow:0 4px 18px rgba(139,92,246,.10)}
+.gv-head .gv-id b,.gv-id b{color:#4338ca!important}
+.gv-crumb{background:linear-gradient(90deg,#eef2ff,#fdf2f8)!important}
+.hero{background:linear-gradient(110deg,#6366f1 0%,#8b5cf6 30%,#ec4899 65%,#f59e0b 100%)!important;border:0!important;border-radius:22px!important;box-shadow:0 12px 30px rgba(236,72,153,.25)!important}
+.hero::after{opacity:.25}
+.sb{background:linear-gradient(180deg,#ffffff,#fdf4ff 60%,#f0f9ff)!important;border-right:1px solid #f3e8ff!important}
+.sb-hd{background:linear-gradient(120deg,#6366f1,#ec4899)!important}
+.sb-sec{color:#7c3aed!important}
+.sb .lc{border-radius:16px!important;background:color-mix(in srgb,var(--bg) 55%,#fff)!important;border-color:color-mix(in srgb,var(--d) 35%,#fff)!important}
+.sb .lc .li{background:var(--d)!important;border-radius:12px!important;box-shadow:0 3px 8px color-mix(in srgb,var(--d) 45%,transparent)}
+.sb .lc b{color:var(--d)!important}
+.stats .st{background:linear-gradient(160deg,#fff 55%,#fdf4ff)!important}
+.st{border-radius:18px!important;box-shadow:0 6px 16px rgba(99,102,241,.10)!important;border:1px solid #f1e8ff!important}
+.dcard{border-radius:20px!important;border-top:5px solid transparent!important;background:linear-gradient(#fff,#fff) padding-box,linear-gradient(90deg,#6366f1,#ec4899,#f59e0b) border-box!important;box-shadow:0 8px 22px rgba(139,92,246,.10)!important}
+.dt{color:#4338ca!important}.dt::after{background:linear-gradient(90deg,#ec4899,#f59e0b)!important}
+.pie-hd b{color:#7c3aed!important}.pie .pl,.pie .lg b{fill:#4338ca;color:#4338ca!important}
+.panel{border-radius:18px!important;box-shadow:0 6px 18px rgba(99,102,241,.08)!important}
+.btn{border-radius:999px!important}
+.b-blue{background:linear-gradient(90deg,#3b82f6,#6366f1)!important}.b-mint{background:linear-gradient(90deg,#10b981,#14b8a6)!important}.b-peach{background:linear-gradient(90deg,#f97316,#f59e0b)!important}
+.gv-foot,footer{background:linear-gradient(90deg,#4f46e5,#7c3aed)!important}
+</style>
 </head><body>
 <aside id="sb" class="sb"><div class="sb-in">
  <div class="sb-hd"><div class="sb-logo">🏫</div><div><b>Pendidikan Khas</b><small>SK Seri Intan · JBA2044</small></div><button class="sb-x" onclick="SB.toggle(false)" aria-label="Tutup">✕</button></div>
@@ -512,7 +558,7 @@ tr.flash td{background:#fef9c3!important;transition:background .4s}
 <button class="lc" style="--bg:#b9dee2;--d:#4f9aa0" onclick="MENU.go(()=>{RPI.open()})"><span class="li"><i class="dance">📘</i></span><span class="lt">Pengisian RPI<small>Rancangan Pendidikan Individu</small></span><b>RPI</b></button>
 <button class="lc" style="--bg:#e3cbbb;--d:#e08a4f" onclick="MENU.go(()=>{RPH.open()})"><span class="li"><i class="dance">🗓️</i></span><span class="lt">Sistem RPH OSC<small>Auto RPH · Pangkalan RPT</small></span><b>RPH</b></button>
 <button class="lc" style="--bg:#c9d6ea;--d:#3b6ea8" onclick="MENU.go(()=>{JW.open()})"><span class="li"><i class="dance">📅</i></span><span class="lt">Jadual Waktu Guru<small>Rujukan · Kelas · Guru · Rumusan</small></span><b>JW</b></button>
-<button class="lc" style="--bg:#d9f2ea;--d:#0f7c5c" onclick="MENU.go(()=>{CLOUD.open()})"><span class="li"><i class="dance">☁️</i></span><span class="lt">Sambungan Cloud<small>Data live semua peranti</small></span><b>LIVE</b></button>
+<button class="lc" style="--bg:#ffe4ef;--d:#e11d74" onclick="MENU.go(()=>{STAF.open('guru')})"><span class="li"><i class="dance">👩‍🏫</i></span><span class="lt">Data Guru<small>Guru PPKI &amp; Pra PPKI</small></span><b id="lSG">0</b></button> <button class="lc" style="--bg:#fff3cd;--d:#d97706" onclick="MENU.go(()=>{STAF.open('ppm')})"><span class="li"><i class="dance">🧑‍🤝‍🧑</i></span><span class="lt">Data PPM<small>Pembantu Pengurusan Murid</small></span><b id="lSP">0</b></button> <button class="lc" style="--bg:#d9f2ea;--d:#0f7c5c" onclick="MENU.go(()=>{CLOUD.open()})"><span class="li"><i class="dance">☁️</i></span><span class="lt">Sambungan Cloud<small>Data live semua peranti</small></span><b>LIVE</b></button>
 <button class="lc" style="--bg:#e1dbb6;--d:#bba23f" onclick="MENU.go(()=>{openPdfList()})"><span class="li"><i class="dance">📄</i></span><span class="lt">Senarai Semua Murid<small>cetak / simpan PDF</small></span><b>PDF</b></button>
 </div>
  <div class="sb-sec">📚 Rujukan Wajib Guru</div>
@@ -591,13 +637,13 @@ return{open,close,toggle,find,exp}})();
 
 <script>
 const MENU=(()=>{const on=id=>{const e=document.getElementById(id);return e&&e.classList.contains('on')};
-function clear(){try{if(on('lv'))closeList()}catch(e){}try{if(on('pl'))closePdfList()}catch(e){}try{RPH.close()}catch(e){}try{JW.close()}catch(e){}try{RPIINFO.close()}catch(e){}try{SB.close()}catch(e){}}
+function clear(){try{if(on('lv'))closeList()}catch(e){}try{if(on('pl'))closePdfList()}catch(e){}try{RPH.close()}catch(e){}try{JW.close()}catch(e){}try{RPIINFO.close()}catch(e){}try{SB.close()}catch(e){}try{STAF.close()}catch(e){}}
 function go(fn){clear();const busy=['pbd','rpi'].filter(on);if(busy.length){try{busy.includes('pbd')?PBD.home():RPI.home()}catch(e){}setTimeout(()=>{if(!['pbd','rpi'].some(on))fn()},60)}else fn();try{SB.toggle(false)}catch(e){}}
 function home(){go(()=>{window.scrollTo({top:0,behavior:'smooth'})})}
 return{go,home}})();
 </script>
 <script>
-const CH={pp:'#3b6ea8',pra:'#2f9e7a',ap:'#d9822b',L:'#2f6db5',P:'#d1495b',all:'#475569'};
+const CH={pp:'#6366f1',pra:'#10b981',ap:'#f97316',L:'#3b82f6',P:'#ec4899',all:'#8b5cf6'};
 const BLN12=['Jan','Feb','Mac','Apr','Mei','Jun','Jul','Ogo','Sep','Okt','Nov','Dis'];
 const BLNF=['Januari','Februari','Mac','April','Mei','Jun','Julai','Ogos','September','Oktober','November','Disember'];
 const SEX=d=>(+d.ic.slice(-1))%2?'L':'P';
@@ -629,8 +675,8 @@ function ANA(act){
 }
 function donut(seg,opt){
  opt=opt||{};seg=seg.filter(s=>s[1]>0);const n=seg.length,tot=seg.reduce((t,s)=>t+s[1],0);
- const CAT=['#0f2c4c','#2b7a8c','#c39b2e','#7a8ca3','#1f5f99','#8a3b48','#4f7d5c','#a8bccd','#5b4f8a','#d8c27a','#3d5a73','#b76e3c'];
- const seqC=i=>{const t=n<2?0:i/(n-1),A=[15,44,76],Z=[150,190,214];return `rgb(${A.map((v,k)=>Math.round(v+(Z[k]-v)*t)).join(',')})`};
+ const CAT=['#6366f1','#ec4899','#f59e0b','#10b981','#06b6d4','#f97316','#8b5cf6','#ef4444','#84cc16','#14b8a6','#eab308','#a855f7'];
+ const seqC=i=>{const t=n<2?0:i/(n-1),A=[99,102,241],Z=[244,114,182];return `rgb(${A.map((v,k)=>Math.round(v+(Z[k]-v)*t)).join(',')})`};
  seg=seg.map((s,i)=>[s[0],s[1],opt.seq?seqC(i):CAT[i%CAT.length],s[3]]);
  const out=n<=6,W=out?320:240,H=out?250:240,cx=W/2,cy=H/2,R=out?88:104;let a=-Math.PI/2,paths='',labs='';
  const pt=(ang,rad)=>[cx+rad*Math.cos(ang),cy+rad*Math.sin(ang)];
@@ -777,6 +823,23 @@ t();setInterval(t,30000)})();
 <label>Didaftarkan oleh <span class="req">*</span><input id="rgGuru" placeholder="Nama guru"></label>
 <div class="err" id="rgErr"></div></div>
 <div class="mf"><button class="btn b-peach" onclick="closeReg()">Batal</button><button class="btn b-mint" onclick="saveReg()">💾 Daftar &amp; Simpan</button></div></div></div>
+<div class="lv" id="stf" style="z-index:26"><div class="lv-wrap"><div class="lv-top"><div><h2 id="sfT"></h2><div class="sub">SK SERI INTAN · JBA2044 · ☎ 07-772 7908 · Sumber: DATA GURU &amp; PPM KLUANG PPKI / PRA PPKI 2026</div></div>
+<div class="pbd-row"><button class="btn b-blue" onclick="MENU.home()">🏠 Dashboard</button><button class="btn b-mint" onclick="STAF.edit()">➕ Tambah</button><button class="btn b-lilac" onclick="STAF.print()">🖨 Cetak</button></div></div>
+<div class="sf-tabs" id="sfTabs"></div><div class="sf-stats" id="sfStats"></div>
+<div class="sf-bar"><input id="sfQ" type="search" placeholder="🔎 Cari nama, jawatan, gred, telefon…" oninput="STAF.render()"><label class="sf-sw"><input type="checkbox" id="sfShow" onchange="STAF.render()"> Papar No. KP &amp; alamat penuh</label></div>
+<div class="sf-grid" id="sfGrid"></div>
+<div class="sf-print" id="sfPrint"></div></div></div>
+<div class="ov" id="ovS" style="z-index:61"><div class="modal sf-modal"><div class="mh" id="sfMh">✏️ Kemas Kini Maklumat</div><div class="mb sf-form">
+<label>Kategori<select id="sfKat"><option value="guru">Guru</option><option value="ppm">PPM</option></select></label>
+<label>Jawatan<input id="sfJaw" list="sfJawL" placeholder="Guru / PPM / Penyelaras"><datalist id="sfJawL"><option>GPK PK</option><option>Penyelaras</option><option>Guru</option><option>Guru Pra PPKI</option><option>PPM</option><option>PPM Pra PPKI</option></datalist></label>
+<label class="w2">Nama (huruf besar) <span class="req">*</span><input id="sfNama"></label>
+<label>No. KP<input id="sfIc" placeholder="xxxxxx-xx-xxxx"></label><label>No. Telefon<input id="sfTel" placeholder="017-1234567"></label>
+<label>Gred semasa<input id="sfGred" placeholder="DG10 / N2"></label><label>Status<select id="sfStatus"><option></option><option>Berkahwin</option><option>Bujang</option><option>Lain-lain</option></select></label>
+<label class="w2">Alamat semasa<textarea id="sfAlamat" rows="2"></textarea></label>
+<label>Jumlah tahun berkhidmat<input id="sfKhid" placeholder="10 TAHUN"></label><label>Tahun berkhidmat di sekolah ini<input id="sfKsek" placeholder="2 TAHUN 3 BULAN"></label>
+<div class="err w2" id="sfErr"></div></div>
+<div class="mf"><button class="btn b-del" id="sfDel" style="margin-right:auto" onclick="STAF.del()">🗑 Padam</button><button class="btn b-peach" onclick="STAF.closeEd()">Batal</button><button class="btn b-mint" onclick="STAF.save()">💾 Simpan</button></div></div></div>
+<!--/stf-->
 <div class="ov" id="ov"><div class="modal"><div class="mh">🗑 Padam Rekod Murid</div><div class="mb">
 <div class="who" id="mWho"></div>
 <label>Sebab dipadam <span class="req">*</span><select id="fSebab"><option value="">Pilih sebab</option>
@@ -3059,13 +3122,52 @@ return{open,close,go,sync}})();
 <div class="cf"><button class="pri" onclick="CLOUD.save()">💾 Simpan &amp; Sambung</button><button onclick="CLOUD.syncNow()">🔄 Segerak sekarang</button><button onclick="CLOUD.copyLink()">🔗 Salin pautan persediaan</button><button class="dan" onclick="CLOUD.disconnect()">Putuskan</button><button onclick="CLOUD.close()">Tutup</button></div>
 </div></div>
 <div class="cl-bar" id="clBar"><span>🔄 Ada kemas kini daripada guru lain</span><button onclick="CLOUD.applyPending()">Muat semula</button></div>
+<script id="stafJs">
+const STAF=(()=>{const SK=KEY+'_staf';const BASE0=[{"id": "s01", "kat": "guru", "jaw": "GPK PK", "nama": "MUHAMMAD MUIZZUDDIN BIN MAHBUT", "ic": "880711-08-6647", "tel": "013-5922864", "gred": "DG10", "alamat": "NO 93 JALAN 6/7, TAMAN SERI IMPIAN, 86000 KLUANG, JOHOR", "status": "Berkahwin", "khid": "13 TAHUN", "ksek": "1 TAHUN 4 BULAN"}, {"id": "s02", "kat": "guru", "jaw": "Penyelaras", "nama": "RAHIMAH BINTI KASSIM", "ic": "790209-01-5422", "tel": "012-3178297", "gred": "DG12", "alamat": "NO 34 JALAN MENGKIBOL 3/20 TAMAN MENGKIBOL 86000 KLUANG JOHOR", "status": "Berkahwin", "khid": "19 TAHUN", "ksek": "6 TAHUN"}, {"id": "s03", "kat": "guru", "jaw": "Guru", "nama": "LIZA WATTI BINTI ABAS", "ic": "840830-01-6020", "tel": "019-7042648", "gred": "DG10", "alamat": "NO 22, JALAN 17, TAMAN KLUANG BARAT,86000 KLUANG", "status": "Berkahwin", "khid": "15 TAHUN", "ksek": "6 TAHUN"}, {"id": "s04", "kat": "guru", "jaw": "Guru", "nama": "KHURAIM ASSADI BIN SAMSUDIN", "ic": "920623-01-5439", "tel": "013-7441519", "gred": "DG10", "alamat": "", "status": "", "khid": "", "ksek": ""}, {"id": "s05", "kat": "guru", "jaw": "Guru", "nama": "MASITA BINTI TAHIR ISNIN", "ic": "740314-01-6034", "tel": "013-7479141", "gred": "DG10", "alamat": "NO 291, JALAN USAHA 22, TAMAN SRI LAMBAK, 86000 KLUANG, JOHOR", "status": "Berkahwin", "khid": "27 TAHUN", "ksek": "27 TAHUN"}, {"id": "s06", "kat": "guru", "jaw": "Guru", "nama": "NORULHUDA BINTI TAHIR", "ic": "740108-01-6666", "tel": "012-7601814", "gred": "DG10", "alamat": "NO 16,JLN PELANGI 13,TMN PELANGI 86000 KLUANG", "status": "Berkahwin", "khid": "27 TAHUN", "ksek": "27 TAHUN"}, {"id": "s07", "kat": "guru", "jaw": "Guru", "nama": "ZAITARUL AKMA BINTI ZAKARIA", "ic": "920211-11-5660", "tel": "014-5097147", "gred": "DG10", "alamat": "NO 8, JALAN TASIK INDAH 7/2, TAMAN TASIK INDAH,86000 KLUANG, JOHOR", "status": "Bujang", "khid": "9 TAHUN", "ksek": "9 TAHUN"}, {"id": "s08", "kat": "guru", "jaw": "Guru", "nama": "ZALEHA BINTI TUKIAU @TUGIYO", "ic": "810330-01-6342", "tel": "019-308 0783", "gred": "DG10", "alamat": "694,JALAN SERI IMPIAN 1/4, TAMAN SERI IMPIAN, 86000 KLUANG, JOHOR", "status": "Berkahwin", "khid": "15 TAHUN", "ksek": "1 TAHUN 4 BULAN"}, {"id": "s09", "kat": "guru", "jaw": "Guru Pra PPKI", "nama": "AZURA BINTI ADNAN", "ic": "730522-01-5432", "tel": "019-3134602", "gred": "DG10", "alamat": "NO 397 JALAN SERI IMPIAN 6/18, BANDAR SERI IMPIAN,86000 KLUANG,JOHOR", "status": "Berkahwin", "khid": "17 TAHUN", "ksek": "1 TAHUN 3 BULAN"}, {"id": "s10", "kat": "ppm", "jaw": "PPM", "nama": "SITI NOR NAJIHAH BINTI YAMAT", "ic": "941103-12-5258", "tel": "014-5467652", "gred": "N1", "alamat": "NO 52A, JALAN SETIA MUTIARA 2/5,TAMAN SETIA MUTIARA 86000 KLUANG", "status": "Berkahwin", "khid": "6 TAHUN", "ksek": "4 TAHUN"}, {"id": "s11", "kat": "ppm", "jaw": "PPM", "nama": "MOHD AFZAINIZAM BIN HARUN", "ic": "860506-23-5617", "tel": "017-7520049", "gred": "N2", "alamat": "NO 18 JALAN SAUJANA BISTARI 4,TAMAN SAUJANA 86000 KLUANG JOHOR", "status": "Berkahwin", "khid": "18 TAHUN", "ksek": "6 TAHUN"}, {"id": "s12", "kat": "ppm", "jaw": "PPM Pra PPKI", "nama": "ZAMZARINA BINTI HAZRI", "ic": "800525-06-5102", "tel": "011-32328963", "gred": "N2", "alamat": "NO 40 JALAN 10 TAMAN SRI KLUANG 86000 KLUANG JOHOR", "status": "Berkahwin", "khid": "17 TAHUN", "ksek": "17 TAHUN"}, {"id": "s13", "kat": "ppm", "jaw": "PPM", "nama": "SITI MUZAIYANAH BINTI MAHPUT", "ic": "771117-01-6002", "tel": "019-7760249", "gred": "N2", "alamat": "NO 1, LORONG MESRA RAKYAT, KAMPUNG TENGAH, 86000 KLUANG", "status": "Berkahwin", "khid": "18 TAHUN", "ksek": "2 TAHUN"}, {"id": "s14", "kat": "ppm", "jaw": "PPM", "nama": "NORLAILY BINTI MOHD JANI", "ic": "690502-04-5358", "tel": "014-4005098", "gred": "N2", "alamat": "NO.14 JALAN 49E TAMAN KLUANG BARAT 86000 KLUANG JOHOR", "status": "Berkahwin", "khid": "17 TAHUN", "ksek": "15 TAHUN"}];
+let ov={};const ld=()=>{try{ov=JSON.parse(localStorage.getItem(SK)||'{}')}catch(e){ov={}}};ld();
+const all=()=>{const m={};BASE0.forEach(r=>m[r.id]=Object.assign({},r));Object.entries(ov).forEach(([id,r])=>{if(!r)return;if(r.del){delete m[id];return}m[id]=Object.assign(m[id]||{id},r,{id})});return Object.values(m)};
+const ORD=j=>{j=(j||'').toUpperCase();return j.startsWith('GPK')?0:j.startsWith('PENYELARAS')?1:j==='GURU'?2:j.includes('GURU')?3:j==='PPM'?4:5};
+let kat='guru',cur=null;
+const e=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const ini=n=>{const p=n.split(/\s+(?:BIN|BINTI|A\/L|A\/P|@)\s*/)[0].split(/\s+/).filter(x=>!['MUHAMMAD','MOHD','NUR','SITI'].includes(x));return ((p[0]||n)[0]+((p[1]||'')[0]||'')).toUpperCase()};
+const COL=['#ec4899','#8b5cf6','#3b82f6','#06b6d4','#10b981','#f59e0b','#f97316','#ef4444','#14b8a6','#a855f7'];
+const yrs=s=>{const m=String(s||'').match(/(\d+)\s*TAHUN/i);return m?+m[1]:null};
+const mask=ic=>ic?ic.replace(/\d{4}$/,'••••'):'—';
+function list(){const q=(document.getElementById('sfQ').value||'').toLowerCase();return all().filter(r=>r.kat===kat).filter(r=>!q||[r.nama,r.jaw,r.gred,r.tel,r.status].join(' ').toLowerCase().includes(q)).sort((a,b)=>ORD(a.jaw)-ORD(b.jaw)||a.nama.localeCompare(b.nama))}
+function counts(){const a=all();const g=a.filter(r=>r.kat==='guru').length,p=a.filter(r=>r.kat==='ppm').length;const s=(id,v)=>{const x=document.getElementById(id);if(x)x.textContent=v};s('lSG',g);s('lSP',p);return{g,p}}
+function render(){const c=counts(),show=document.getElementById('sfShow').checked;
+ document.getElementById('sfT').textContent=kat==='guru'?'👩‍🏫 Data Guru Pendidikan Khas':'🧑‍🤝‍🧑 Data Pembantu Pengurusan Murid (PPM)';
+ document.getElementById('sfTabs').innerHTML=`<button class="${kat==='guru'?'on':''}" onclick="STAF.open('guru')">👩‍🏫 Guru <b>${c.g}</b></button><button class="${kat==='ppm'?'on':''}" onclick="STAF.open('ppm')">🧑‍🤝‍🧑 PPM <b>${c.p}</b></button>`;
+ const L=all().filter(r=>r.kat===kat),gred={};L.forEach(r=>{const k=r.gred||'—';gred[k]=(gred[k]||0)+1});const ys=L.map(r=>yrs(r.khid)).filter(x=>x!=null),av=ys.length?Math.round(ys.reduce((a,b)=>a+b,0)/ys.length):'—';
+ document.getElementById('sfStats').innerHTML=`<div class="sfs" style="--c:#ec4899"><span>Jumlah ${kat==='guru'?'guru':'PPM'}</span><b>${L.length}</b><small>orang</small></div>`+Object.entries(gred).sort().map(([g,n],i)=>`<div class="sfs" style="--c:${COL[(i+2)%COL.length]}"><span>Gred ${e(g)}</span><b>${n}</b><small>orang</small></div>`).join('')+`<div class="sfs" style="--c:#10b981"><span>Purata pengalaman</span><b>${av}</b><small>tahun</small></div>`;
+ const R=list();
+ document.getElementById('sfGrid').innerHTML=R.length?R.map((r,i)=>`<div class="sfc" style="--c:${COL[i%COL.length]}"><div class="sfc-h"><div class="sfa">${e(ini(r.nama))}</div><div class="sfn"><span class="sfj">${e(r.jaw||'-')}</span><b>${e(r.nama)}</b></div>${r.gred?`<span class="sfg">${e(r.gred)}</span>`:''}</div>
+ <div class="sfc-b"><div><i>📞</i>${r.tel?`<a href="tel:${e(r.tel.replace(/[^\d+]/g,''))}">${e(r.tel)}</a>`:'—'}</div><div><i>🪪</i>${e(show?r.ic||'—':mask(r.ic))}</div><div><i>💍</i>${e(r.status||'—')}</div><div><i>⏳</i>${e(r.khid||'—')} berkhidmat · ${e(r.ksek||'—')} di sekolah ini</div><div class="sfad"><i>🏠</i>${e(show?r.alamat||'—':(r.alamat?r.alamat.replace(/^.*?(\d{5}.*)$/,'… $1'):'—'))}</div></div>
+ <div class="sfc-f"><button class="btn b-lilac" onclick="STAF.edit('${r.id}')">✏️ Kemas kini</button></div></div>`).join(''):'<div class="empty">Tiada rekod.</div>'}
+function open(k){kat=k||kat;ld();const v=document.getElementById('stf');v.dataset.k=kat;v.classList.add('on');document.body.style.overflow='hidden';render();v.scrollTop=0}
+function close(){const v=document.getElementById('stf');if(v.classList.contains('on')){v.classList.remove('on');document.body.style.overflow=''}}
+const F=['kat','jaw','nama','ic','tel','gred','status','alamat','khid','ksek'],fid=f=>'sf'+f[0].toUpperCase()+f.slice(1);
+function edit(id){cur=id||null;const r=id?all().find(x=>x.id===id):{kat,jaw:kat==='guru'?'Guru':'PPM'};F.forEach(f=>document.getElementById(fid(f)).value=r[f]||'');
+ document.getElementById('sfMh').textContent=id?'✏️ Kemas Kini Maklumat':(kat==='guru'?'➕ Tambah Guru':'➕ Tambah PPM');document.getElementById('sfDel').style.display=id?'':'none';document.getElementById('sfErr').textContent='';document.getElementById('ovS').classList.add('on')}
+function closeEd(){document.getElementById('ovS').classList.remove('on')}
+function persist(){try{localStorage.setItem(SK,JSON.stringify(ov))}catch(e){}}
+function save(){const r={};F.forEach(f=>r[f]=document.getElementById(fid(f)).value.trim());r.nama=r.nama.toUpperCase().replace(/\s+/g,' ');if(r.nama.length<3){document.getElementById('sfErr').textContent='⚠ Sila isi nama penuh.';return}
+ const id=cur||('n'+Date.now().toString(36));ov[id]=r;persist();closeEd();kat=r.kat;render();toast('✅ Disimpan: '+r.nama)}
+function del(){if(!cur)return;const r=all().find(x=>x.id===cur);ask({t:'🗑 Padam rekod?',m:`Padam <b>${e(r.nama)}</b> daripada senarai?`,b:[['Ya, padam','b-del',()=>{ov[cur]={del:true};persist();closeEd();render();toast('🗑 Rekod dipadam')}],['Batal','b-blue']]})}
+function print(){const R=list(),show=document.getElementById('sfShow').checked;const w=document.getElementById('sfPrint');
+ w.innerHTML=`<h3>SK SERI INTAN (JBA2044) · ${kat==='guru'?'DATA GURU PENDIDIKAN KHAS':'DATA PEMBANTU PENGURUSAN MURID'} 2026</h3><table><thead><tr><th>Bil</th><th>Jawatan</th><th>Nama</th><th>No. KP</th><th>No. Tel</th><th>Gred</th><th>Alamat</th><th>Status</th><th>Thn Khidmat</th><th>Di Sekolah</th></tr></thead><tbody>${R.map((r,i)=>`<tr><td>${i+1}</td><td>${e(r.jaw)}</td><td>${e(r.nama)}</td><td>${e(show?r.ic:mask(r.ic))}</td><td>${e(r.tel)}</td><td>${e(r.gred)}</td><td>${e(show?r.alamat:'')}</td><td>${e(r.status)}</td><td>${e(r.khid)}</td><td>${e(r.ksek)}</td></tr>`).join('')}</tbody></table>`;
+ document.body.classList.add('sf-printing');setTimeout(()=>{try{window.print()}catch(x){}setTimeout(()=>document.body.classList.remove('sf-printing'),300)},50)}
+function _reload(){ld();counts();if(document.getElementById('stf').classList.contains('on')&&!document.getElementById('ovS').classList.contains('on'))render()}
+setTimeout(counts,0);
+return{open,close,render,edit,closeEd,save,del,print,_reload}})();
+</script>
 <script id="cloudJs">
 const CLOUD=(()=>{
 const DEF={url:'https://script.google.com/macros/s/AKfycbzHP6kVG-SYnA7u_2iRpKRQz4RWr0r0gEs8FW1BK2wrXvIT2ov27nfze_ZHqsfrtuj9/exec',key:'ppki'};                       // boleh diisi supaya guru lain tidak perlu menetapkan
 const LS=window.localStorage,_set=Storage.prototype.setItem,_get=Storage.prototype.getItem;
 const raw=(k,v)=>{try{_set.call(LS,k,v)}catch(e){}},rd=k=>{try{return _get.call(LS,k)}catch(e){return null}};
 const ST=[
- {id:'del',ls:KEY,mod:'main'},{id:'kls',ls:KEY+'_kelas',mod:'main'},{id:'baru',ls:KEY+'_baru',mod:'main'},{id:'guru',ls:KEY+'_guru',mod:'guru',str:true},
+ {id:'del',ls:KEY,mod:'main'},{id:'kls',ls:KEY+'_kelas',mod:'main'},{id:'baru',ls:KEY+'_baru',mod:'main'},{id:'staf',ls:KEY+'_staf',mod:'staf'},{id:'guru',ls:KEY+'_guru',mod:'guru',str:true},
  {id:'rpi',ls:KEY+'_rpi',mod:'rpi'},{id:'pbd',ls:KEY+'_pbd',mod:'pbd',exclude:['per']},{id:'jw',ls:'jw-ppki',mod:'jw',include:['gk']}];
 const byLs={};ST.forEach(s=>byLs[s.ls]=s);
 const J=x=>JSON.stringify(x);
@@ -3111,7 +3213,7 @@ async function push(){const d=diff();if(!d.length)return 0;
 function editingIn(id){const o=document.getElementById(id);const a=document.activeElement;return o&&o.classList.contains('on')&&a&&o.contains(a)&&/INPUT|TEXTAREA|SELECT/.test(a.tagName)||(a&&a.isContentEditable&&o&&o.contains(a))}
 const MOD={main:{ov:'lv',run(){try{deleted=JSON.parse(rd(KEY)||'{}')}catch(e){}try{kls=JSON.parse(rd(KEY+'_kelas')||'{}')}catch(e){}try{baru=JSON.parse(rd(KEY+'_baru')||'{}');mergeBaru()}catch(e){}try{render()}catch(e){}}},
  guru:{ov:'pl',run(){const e=document.getElementById('fGuru');if(e&&document.activeElement!==e)e.value=rd(KEY+'_guru')||''}},
- rpi:{ov:'rpi',run(){try{RPI._reload()}catch(e){}}},pbd:{ov:'pbd',run(){try{PBD._reload()}catch(e){}}},jw:{ov:'jwv',run(){try{JW._reload()}catch(e){}}}};
+ rpi:{ov:'rpi',run(){try{RPI._reload()}catch(e){}}},pbd:{ov:'pbd',run(){try{PBD._reload()}catch(e){}}},jw:{ov:'jwv',run(){try{JW._reload()}catch(e){}}},staf:{ov:'ovS',run(){try{STAF._reload()}catch(e){}}}};
 function reload(mods){mods.forEach(m=>{const M=MOD[m];if(!M)return;if(editingIn(M.ov)||(m==='rpi'&&editingIn('riv'))){pend.add(m);return}muted=true;try{M.run()}finally{muted=false}});
  document.getElementById('clBar').classList.toggle('on',pend.size>0)}
 function applyPending(){const m=[...pend];pend.clear();document.getElementById('clBar').classList.remove('on');muted=true;try{m.forEach(x=>MOD[x]&&MOD[x].run())}finally{muted=false}}
